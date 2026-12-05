@@ -1,4 +1,4 @@
-# Nivesh.ai — Complete Prototype (Stages 1–3 + Final Build)
+# Nivesh.ai — Complete Prototype 
 
 Nivesh.ai is an investment safety assistant that helps ordinary people —
 elderly parents, first-time smartphone users, students — check suspicious
