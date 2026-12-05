@@ -1,0 +1,32 @@
+{
+  "name": "nivesh-ai",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Nivesh.ai — AI-powered investment-offer safety checker (Stages 1–3).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:samples": "node scripts/test-samples.mjs",
+    "test:e2e": "node scripts/e2e.mjs",
+    "test:ratings": "node scripts/test-ratings.mjs",
+    "test": "npm run test:samples && npm run test:ratings && npm run test:features",
+    "test:features": "node scripts/test-features.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^1.3.0",
+    "lucide-react": "^1.88.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.65.2",
+    "vite": "^5.4.11"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true,
+    "protobufjs@7.6.6": true
+  }
+}
